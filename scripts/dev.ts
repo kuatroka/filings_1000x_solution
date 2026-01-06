@@ -41,7 +41,7 @@ function onProcessReady() {
 
 // Start API Server
 console.log("Starting API server on port 3005...");
-const apiServer = spawn("bun", ["run", "dashboard/server.ts"], {
+const apiServer = spawn("bun", ["run", "dashboard-mosaic/server.ts"], {
   cwd: rootDir,
   stdio: "inherit",
   shell: true

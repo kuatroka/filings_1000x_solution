@@ -6,7 +6,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "server": "bun run server.ts"
+    "server": "bun run server.ts",
+    "server:watch": "bun --watch server.ts"
   },
   "dependencies": {
     "@uwdata/mosaic-core": "^0.21.1",

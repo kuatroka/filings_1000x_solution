@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "bun scripts/dev.ts",
-    "dashboard": "bun run dashboard/server.ts",
+    "dashboard": "bun run dashboard-mosaic/server.ts",
     "cli": "bun run src/cli.ts",
     "analyze": "bun run src/cli.ts analyze",
     "process": "bun run src/cli.ts process",
